@@ -1,0 +1,2 @@
+# whell_classification
+測試使用hugging face中的 timm/mobilenetv3_small_100.lamb_in1k 模型進行輪胎瑕疵的分類
